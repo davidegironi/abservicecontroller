@@ -110,7 +110,6 @@
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
     <None Include="packages.config" />
-    <None Include="TestServices.sqlite" />
     <None Include="Services.sqlite">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
@@ -156,6 +155,6 @@
     <Copy Condition="Exists('$(DeployedConfig)')" SourceFiles="$(IntermediateOutputPath)$(TargetFileName).config" DestinationFiles="$(DeployedConfig)" />
   </Target>
   <PropertyGroup>
-    <PostBuildEvent>if exist "$(ProjectDir)Services.Debug.sqlite" xcopy "$(ProjectDir)Services.Debug.sqlite" "$(TargetDir)/Services.sqlite" /v /y</PostBuildEvent>
+    <PostBuildEvent>if exist "$(ProjectDir)Services.Debug.sqlite" xcopy "$(ProjectDir)Services.Debug.sqlite" "$(TargetDir)Services.sqlite" /v /y</PostBuildEvent>
   </PropertyGroup>
 </Project>

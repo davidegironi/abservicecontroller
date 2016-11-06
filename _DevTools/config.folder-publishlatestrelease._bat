@@ -1,0 +1,6 @@
+@echo off
+
+rem Customize this file and copy it to ../../_DevTools folder
+
+rem path where the releases will be copied to
+set DESTBASEPATH=%UserProfile%\Releases

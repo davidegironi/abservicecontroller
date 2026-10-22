@@ -29,9 +29,8 @@ if ERRORLEVEL 1 (
 	pause
 	exit %ERRORLEVEL%
 )
-cmd /C run-distributereleasedbg.bat
+cmd /C run-nugetdistribute.bat
 if ERRORLEVEL 1 (
 	pause
 	exit %ERRORLEVEL%
 )
-

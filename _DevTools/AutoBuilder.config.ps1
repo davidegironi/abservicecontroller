@@ -4,12 +4,11 @@ $solutionName = "ABServiceController"
 
 #set version
 $versionMajor = "1"
-$versionMinor = "0"
+$versionMinor = "1"
 $versionBuild = GetVersionBuild
-$versionRevision = "45"
+$versionRevision = "0"
 #build version number
-$assemblyVersion = GetVersion $versionMajor $versionMinor $versionBuild $versionRevision
-$fileVersion = $assemblyVersion
+$version = GetVersion $versionMajor $versionMinor $versionBuild $versionRevision
 
 #base folder for of the solution
 $baseDir  = Resolve-Path .\..\

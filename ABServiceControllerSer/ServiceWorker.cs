@@ -14,7 +14,6 @@ using System.IO;
 using System.Linq;
 using System.Net.Mail;
 using System.ServiceProcess;
-using System.Text;
 
 namespace AB.Service.Controller.Service
 {
@@ -53,11 +52,11 @@ namespace AB.Service.Controller.Service
             //we are here every seconds, if this service is not already running
             log.Info("starting...");
 
-            //CreateDataBase(); //run once
-
             if (!File.Exists(servicesSQLITE))
             {
-                log.Error("Error: can not find Services DB");
+                CreateDataBase();
+
+                log.Error("Error: can not find Services DB, created a new one");
                 return;
             }
 

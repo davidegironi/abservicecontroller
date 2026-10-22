@@ -17,7 +17,11 @@ using System.ServiceProcess;
 
 namespace AB.Service.Controller.Service
 {
+#if NETFRAMEWORK
     public class ServiceWorker
+#else
+    public class ServiceWorker : AB.Service.ABServiceBase
+#endif
     {
         private readonly log4net.ILog log = null;
 
@@ -45,6 +49,10 @@ namespace AB.Service.Controller.Service
             SMTP_username = ConfigurationManager.AppSettings["SMTP_username"];
             SMTP_password = ConfigurationManager.AppSettings["SMTP_password"];
             SMTP_enablessl = Convert.ToBoolean(ConfigurationManager.AppSettings["SMTP_enablessl"]);
+
+#if !NETFRAMEWORK
+            ServiceManager = new AB.Service.ABServiceManager(60, Do);
+#endif
         }
 
         public void Do()

@@ -1,4 +1,12 @@
-﻿using System.ServiceProcess;
+﻿#if NETFRAMEWORK
+using System.ServiceProcess;
+#else
+using AB.Service;
+using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Hosting;
+using System.Diagnostics;
+#endif
+using System;
 
 namespace AB.Service.Controller.Service
 {
@@ -9,15 +17,38 @@ namespace AB.Service.Controller.Service
         /// </summary>
         static void Main(string[] args)
         {
-            if (System.Environment.UserInteractive)
-                AB.Service.ABServiceConsole.ConsoleApp(args, System.Reflection.Assembly.GetExecutingAssembly().Location, new ServiceMain());
+#if NETFRAMEWORK
+            if (Environment.UserInteractive)
+                ABServiceConsole.ConsoleApp(args, System.Reflection.Assembly.GetExecutingAssembly().Location, new ServiceMain());
 
-            ServiceBase[] ServicesToRun;
-            ServicesToRun = new ServiceBase[]
+            ServiceBase[] servicesToRun =
             {
                 new ServiceMain()
             };
-            ServiceBase.Run(ServicesToRun);
+            ServiceBase.Run(servicesToRun);
+#else
+            using (var host = Host.CreateDefaultBuilder(args)
+                .UseWindowsService()
+                .ConfigureServices((hostContext, services) =>
+                {
+                    services.AddSingleton<ServiceWorker>();
+                    services.AddHostedService(provider => provider.GetRequiredService<ServiceWorker>());
+                })
+                .Build())
+            {
+                if (Environment.UserInteractive)
+                {
+                    using (var process = Process.GetCurrentProcess())
+                    {
+                        var serviceLocation = process.MainModule.FileName;
+                        ABServiceConsole.ConsoleApp(args, serviceLocation, host.Services.GetRequiredService<ServiceWorker>());
+                    }
+                    return;
+                }
+
+                host.Run();
+            }
+#endif
         }
     }
 }

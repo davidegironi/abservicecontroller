@@ -2,7 +2,7 @@
   <PropertyGroup>
     <TargetFrameworks>net472;netcoreapp3.1;net8.0</TargetFrameworks>
     <RuntimeIdentifiers>win-x86;win-x64</RuntimeIdentifiers>
-    <NoWarn>$(NoWarn);CA1416;</NoWarn>
+    <NoWarn>$(NoWarn);CA1416</NoWarn>
     <RootNamespace>AB.Service.Controller.Service</RootNamespace>
     <OutputType>WinExe</OutputType>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>

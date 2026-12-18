@@ -6,9 +6,9 @@
     <RootNamespace>AB.Service.Controller.Service</RootNamespace>
     <OutputType>WinExe</OutputType>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
-    <Version>1.1.32222.1</Version>
-    <AssemblyVersion>1.1.32222.1</AssemblyVersion>
-    <FileVersion>1.1.32222.1</FileVersion>
+    <Version>1.1.32417.1</Version>
+    <AssemblyVersion>1.1.32417.1</AssemblyVersion>
+    <FileVersion>1.1.32417.1</FileVersion>
     <AssemblyName>ABServiceControllerSer</AssemblyName>
     <ApplicationIcon>Resources\Images\ico_sctser.ico</ApplicationIcon>
     <UserSecretsId>f2cc4ce9-24e3-4abd-ba51-cd19d699a542</UserSecretsId>
@@ -52,10 +52,10 @@
     <TransformXml Source="App.config" Destination="$(IntermediateOutputPath)$(TargetFileName).config" Transform="App.$(Configuration).config" />
   </Target>
   <ItemGroup>
-    <PackageReference Include="log4net" Version="3.5.0" />
+    <PackageReference Include="log4net" Version="3.6.0" />
     <PackageReference Include="SQLitePCLRaw.lib.e_sqlite3" Version="2.1.14" />
     <PackageReference Include="System.Data.SQLite" Version="2.0.4" Condition="'$(TargetFramework)' != 'net472'" />
-    <PackageReference Include="AvioBrain.Service" Version="1.2.32221.1" />
+    <PackageReference Include="AvioBrain.Service" Version="1.2.32417.1" />
   </ItemGroup>
   <ItemGroup Condition="'$(TargetFramework)' == 'net472'">
     <PackageReference Include="Stub.System.Data.SQLite.Core.NetFramework" Version="1.0.119" />
@@ -63,12 +63,12 @@
     <PackageReference Include="System.Data.SQLite.Linq" Version="1.0.119" />
   </ItemGroup>
   <ItemGroup Condition="'$(TargetFramework)' == 'netcoreapp3.1'">
-    <PackageReference Include="System.Configuration.ConfigurationManager" Version="6.0.0" />
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="6.0.1" />
     <PackageReference Include="System.ServiceProcess.ServiceController" Version="6.0.0" />
   </ItemGroup>
   <ItemGroup Condition="'$(TargetFramework)' == 'net8.0'">
-    <PackageReference Include="System.Configuration.ConfigurationManager" Version="8.0.0" />
-    <PackageReference Include="System.ServiceProcess.ServiceController" Version="8.0.1" />
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="8.0.1" />
+    <PackageReference Include="System.ServiceProcess.ServiceController" Version="8.0.0" />
   </ItemGroup>
   <ItemGroup Condition="'$(TargetFramework)' == 'net472'">
     <Reference Include="System.ComponentModel.DataAnnotations" />

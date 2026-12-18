@@ -47,6 +47,12 @@ $builds = @(
 		#commands to run before packaging of the release source
 		ReleaseBinCmd = @(
 			@{
+				Cmd = ".\packagesupdate-aviobrain.bat"
+			},
+			@{
+				Cmd = ".\license-generatethirdparty.bat"
+			},
+			@{
 				Cmd = ".\copylicense.bat"
 			}
 		);

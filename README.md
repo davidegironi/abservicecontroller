@@ -1,7 +1,7 @@
 About
 ===
 
-**ABServiceController** is a service to control service status.
+**ABServiceController** monitors configured Windows services and emails alerts when their status changes.
 
 ## Development
 

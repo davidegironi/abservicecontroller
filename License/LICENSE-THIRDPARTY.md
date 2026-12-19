@@ -9,8 +9,8 @@ Projects scanned: 1. Package/version entries: 85.
 
 | Package | Version | Dependency type | Target framework(s) | Project(s) | NuGet license metadata | Review status |
 | --- | --- | --- | --- | --- | --- | --- |
-| AvioBrain.Service | 1.2.32417.1 | Direct | net472, net8.0, netcoreapp3.1 | ABServiceControllerSer.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| log4net | 3.5.0 | Direct | net472, net8.0, netcoreapp3.1 | ABServiceControllerSer.csproj | Apache-2.0 | NuGet expression; verify package terms |
+| AvioBrain.Service | 1.2.32418.1 | Direct | net472, net8.0, netcoreapp3.1 | ABServiceControllerSer.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| log4net | 3.6.0 | Direct | net472, net8.0, netcoreapp3.1 | ABServiceControllerSer.csproj | Apache-2.0 | NuGet expression; verify package terms |
 | Microsoft.Extensions.Configuration.Abstractions | 6.0.0 | Transitive | netcoreapp3.1 | ABServiceControllerSer.csproj | MIT | NuGet expression; verify package terms |
 | Microsoft.Extensions.Configuration.Abstractions | 8.0.0 | Transitive | net8.0 | ABServiceControllerSer.csproj | MIT | NuGet expression; verify package terms |
 | Microsoft.Extensions.Configuration.Binder | 6.0.0 | Transitive | netcoreapp3.1 | ABServiceControllerSer.csproj | MIT | NuGet expression; verify package terms |
@@ -70,8 +70,8 @@ Projects scanned: 1. Package/version entries: 85.
 | SQLitePCLRaw.lib.e_sqlite3 | 2.1.14 | Direct | net472, net8.0, netcoreapp3.1 | ABServiceControllerSer.csproj | Apache-2.0 | NuGet expression; verify package terms |
 | Stub.System.Data.SQLite.Core.NetFramework | 1.0.119 | Direct | net472 | ABServiceControllerSer.csproj | https://www.sqlite.org/copyright.html | URL only; manual review required |
 | System.Buffers | 4.5.1 | Transitive | netcoreapp3.1 | ABServiceControllerSer.csproj | https://github.com/dotnet/corefx/blob/master/LICENSE.TXT | URL only; manual review required |
-| System.Configuration.ConfigurationManager | 6.0.0 | Direct | netcoreapp3.1 | ABServiceControllerSer.csproj | MIT | NuGet expression; verify package terms |
-| System.Configuration.ConfigurationManager | 8.0.0 | Direct | net8.0 | ABServiceControllerSer.csproj | MIT | NuGet expression; verify package terms |
+| System.Configuration.ConfigurationManager | 6.0.1 | Direct | netcoreapp3.1 | ABServiceControllerSer.csproj | MIT | NuGet expression; verify package terms |
+| System.Configuration.ConfigurationManager | 8.0.1 | Direct | net8.0 | ABServiceControllerSer.csproj | MIT | NuGet expression; verify package terms |
 | System.Data.SQLite.Core | 1.0.119 | Direct | net472 | ABServiceControllerSer.csproj | https://www.sqlite.org/copyright.html | URL only; manual review required |
 | System.Data.SQLite.Linq | 1.0.119 | Direct | net472 | ABServiceControllerSer.csproj | https://www.sqlite.org/copyright.html | URL only; manual review required |
 | System.Data.SQLite | 2.0.4 | Direct | net8.0, netcoreapp3.1 | ABServiceControllerSer.csproj | Not found in local NuGet metadata | Manual review required |
@@ -88,7 +88,7 @@ Projects scanned: 1. Package/version entries: 85.
 | System.Security.Permissions | 6.0.0 | Transitive | netcoreapp3.1 | ABServiceControllerSer.csproj | MIT | NuGet expression; verify package terms |
 | System.Security.Principal.Windows | 5.0.0 | Transitive | netcoreapp3.1 | ABServiceControllerSer.csproj | MIT | NuGet expression; verify package terms |
 | System.ServiceProcess.ServiceController | 6.0.0 | Direct | netcoreapp3.1 | ABServiceControllerSer.csproj | MIT | NuGet expression; verify package terms |
-| System.ServiceProcess.ServiceController | 8.0.1 | Direct | net8.0 | ABServiceControllerSer.csproj | MIT | NuGet expression; verify package terms |
+| System.ServiceProcess.ServiceController | 8.0.0 | Direct | net8.0 | ABServiceControllerSer.csproj | MIT | NuGet expression; verify package terms |
 | System.Text.Encodings.Web | 6.0.0 | Transitive | netcoreapp3.1 | ABServiceControllerSer.csproj | MIT | NuGet expression; verify package terms |
 | System.Text.Encodings.Web | 8.0.0 | Transitive | net8.0 | ABServiceControllerSer.csproj | MIT | NuGet expression; verify package terms |
 | System.Text.Json | 6.0.0 | Transitive | netcoreapp3.1 | ABServiceControllerSer.csproj | MIT | NuGet expression; verify package terms |

@@ -99,7 +99,6 @@
     </Compile>
   </ItemGroup>
   <ItemGroup>
-    <Content Include="Resources\Images\ico_sctser.ico" />
     <Content Include="Services-config\Services-config.bat">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>

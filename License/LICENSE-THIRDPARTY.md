@@ -9,7 +9,7 @@ Projects scanned: 1. Package/version entries: 85.
 
 | Package | Version | Dependency type | Target framework(s) | Project(s) | NuGet license metadata | Review status |
 | --- | --- | --- | --- | --- | --- | --- |
-| AvioBrain.Service | 1.2.32420.1 | Direct | net472, net8.0, netcoreapp3.1 | ABServiceControllerSer.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.Service | 1.2.32421.1 | Direct | net472, net8.0, netcoreapp3.1 | ABServiceControllerSer.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
 | log4net | 3.6.0 | Direct | net472, net8.0, netcoreapp3.1 | ABServiceControllerSer.csproj | Apache-2.0 | NuGet expression; verify package terms |
 | Microsoft.Extensions.Configuration.Abstractions | 6.0.0 | Transitive | netcoreapp3.1 | ABServiceControllerSer.csproj | MIT | NuGet expression; verify package terms |
 | Microsoft.Extensions.Configuration.Abstractions | 8.0.0 | Transitive | net8.0 | ABServiceControllerSer.csproj | MIT | NuGet expression; verify package terms |
